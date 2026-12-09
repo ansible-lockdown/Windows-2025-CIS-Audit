@@ -1,6 +1,17 @@
 # Changes to Windows-2025-CIS-Audit
 
 ## CIS Benchmark 2.1.1
+## December 2026 - QA fixes
+
+- section 17 read from auditpol /backup by subcategory GUID, works on non-English hosts
+- 2.2.18, 2.2.32 and 2.2.37 assert the exact membership for the discovered feature state
+- 18.4.1 asserted on domain members only
+- 18.9.29.3, 18.9.35.6.1 and 18.9.35.6.2 titles fixed
+- .gitignore: Windows 2025 snapshot name, secrets and key files
+- run_audit.ps1 example names Windows Server 2025
+- README: feature-dependent user rights
+
+## CIS Benchmark 2.1.1
 ## November 2026 - CIS v2.1.1
 
 - Benchmark version v2.1.0 to v2.1.1

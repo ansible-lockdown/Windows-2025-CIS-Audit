@@ -18,5 +18,7 @@ registry:
         - 9.3.4
       NIST800-53R5:
         - CM-5
+        - SC-7
+        - SC-7(5)
   {{ end }}
 {{ end }}
