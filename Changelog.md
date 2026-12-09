@@ -3,6 +3,8 @@
 ## CIS Benchmark 2.1.1
 ## December 2026 - QA fixes
 
+- run_audit.ps1 minimum syver 0.22.0
+- README: syver 0.22.0 minimum
 - section 17 read from auditpol /backup by subcategory GUID, works on non-English hosts
 - 2.2.18, 2.2.32 and 2.2.37 assert the exact membership for the discovered feature state
 - 18.4.1 asserted on domain members only

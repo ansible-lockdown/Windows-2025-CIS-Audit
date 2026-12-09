@@ -122,9 +122,9 @@ Two things about syver on Windows:
 - It refuses to run without `--use-alpha=1`. `run_audit.ps1` passes it.
 - A check it cannot run is reported as an ERROR rather than being allowed to
   pass quietly. That behaviour is what makes a green run mean something.
-- **syver 0.16.0 is the minimum, and `run_audit.ps1` enforces it.** Every
-  deliberate skip carries a `skip-reason:` attribute, which older releases
-  reject as unknown, aborting the whole run. syver prints the reason on each
+- **syver 0.22.0 is the minimum, and `run_audit.ps1` enforces it.** Every
+  deliberate skip carries a `skip-reason:` attribute, which releases before
+  0.16.0 reject as unknown, aborting the whole run. syver prints the reason on each
   skipped result: `(reason)` after `skipped` in the documentation format, a
   `skip-reason` field on the result in JSON.
 

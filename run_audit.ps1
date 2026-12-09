@@ -75,10 +75,10 @@ $BenchmarkOs  = 'Windows-2025'
 $AuditBin = if ($env:AUDIT_BIN) { $env:AUDIT_BIN } else { 'C:\Program Files\syver\syver.exe' }
 # Minimum, and enforced rather than warned about. The specs give every
 # deliberate skip a skip-reason: attribute, which syver 0.15.x and older reject
-# as an unknown attribute, aborting the whole run. 0.16.0 also keeps the
-# 0.11.0 behaviour this audit relies on: a check syver cannot run ERRORS rather
-# than passing quietly.
-$AuditBinMinVer = '0.16.0'
+# as an unknown attribute, aborting the whole run. 0.22.0 is the release the
+# role pins; like every release since 0.11.0, a check syver cannot run ERRORS
+# rather than passing quietly.
+$AuditBinMinVer = '0.22.0'
 $AuditFile = if ($env:AUDIT_FILE) { $env:AUDIT_FILE } else { 'syver.yml' }
 $AuditContentLocation = if ($env:AUDIT_CONTENT_LOCATION) {
     $env:AUDIT_CONTENT_LOCATION
