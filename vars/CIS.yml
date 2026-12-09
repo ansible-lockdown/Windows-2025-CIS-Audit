@@ -33,6 +33,8 @@ win25cis_system_role: 'memberserver'
 win25cis_win_skip_for_test: false
 win25cis_iis_and_web_services_installed: false
 win25cis_adfs_installed: false
+win25cis_hyperv_installed: false
+win25cis_exchange_server_running: false
 
 
 ##
