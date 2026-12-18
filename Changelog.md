@@ -1,5 +1,17 @@
 # Changes to Windows-2025-CIS-Audit
 
+## CIS Benchmark 1.0.0
+## December 2026 - QA fixes
+
+- section 17 read from auditpol /backup by subcategory GUID, works on non-English hosts
+- 2.2.19, 2.2.33 and 2.2.38 assert the exact membership for the discovered feature state
+- 18.4.1 asserted on domain members only
+- win_skip_for_test controls reported as skipped
+- 18.9.4.2 title fixed
+- .gitignore: Windows 2025 snapshot name, secrets and key files
+- run_audit.ps1 example names Windows Server 2025
+- README: skipped controls and feature-dependent user rights
+
 ## Based on CIS Benchmark v1.0.0
 ## October 2026
 

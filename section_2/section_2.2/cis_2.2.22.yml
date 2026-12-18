@@ -2,8 +2,7 @@
 
 {{ if and (ne .Vars.win25cis_system_role "domaincontroller") .Vars.win25cis_level_1 }}
   {{ if .Vars.win25cis_rule_2_2_22 }}
-    {{ if not .Vars.win25cis_win_skip_for_test }}
-      {{ if eq .Vars.win25cis_system_role "memberserver" }}
+    {{ if eq .Vars.win25cis_system_role "memberserver" }}
 file:
   win25cis_2_2_22_sedenynetworklogonright:
     title: "2.2.22 | Ensure 'Deny access to this computer from the network' to include 'Guests, Local account and member of Administrators group' (MS only) | SeDenyNetworkLogonRight"
@@ -12,7 +11,9 @@ file:
     contents:
       - '/^(.*,)?S-1-5-114(,.*)?$/'
       - '/^(.*,)?S-1-5-32-546(,.*)?$/'
+    skip: {{ if not .Vars.win25cis_win_skip_for_test }}false{{ else }}true{{ end }}
     meta:
+      skip_reason: "win_skip_for_test is set - the role leaves this control alone so the managing connection survives; set win_skip_for_test: false to apply it"
       memberserver: 1
       server: 1
       CIS_ID:
@@ -24,7 +25,6 @@ file:
         - AC-6(1)
         - AC-6(7)
         - AU-9(4)
-      {{ end }}
     {{ end }}
   {{ end }}
 {{ end }}
